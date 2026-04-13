@@ -20,3 +20,8 @@ docker/db/data/
 .pnpm-store/
 
 *.tsbuildinfo
+
+# Docker
+.env.docker
+secrets/*.txt
+!secrets/*.txt.example
